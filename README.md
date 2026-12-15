@@ -52,6 +52,6 @@ A payments platform deployed in my own AWS account, in an engagement based on a 
 - Legacy servers fail quietly: a debug log, a duplicated cron job, and backups that stopped weeks ago. A runbook written before the incident is worth more than heroics during one.
 
 —
-Robert Hazekamp · [LinkedIn](https://www.linkedin.com/) · [Medium](https://medium.com/)
 
+Robert Hazekamp · [LinkedIn](https://www.linkedin.com/in/robhazekamp/) · [Medium](https://medium.com/@roberthazekamp/backups-stopped-42-days-ago-and-nobody-knew-an-ai-agent-driven-infrastructure-assessment-on-aws-00aed47c048f)
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
